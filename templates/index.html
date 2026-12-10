@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Safna Musthafa | Portfolio</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>Safna Musthafa</h1>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button id="theme-toggle">🌙</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Hi, I'm Safna Musthafa 👋</h1>
+
+        <h2><span id="typing"></span></h2>
+
+        <p>
+          Passionate about building modern websites and web applications using
+          Java, Python, React, HTML, CSS and MySQL.
+        </p>
+
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="#contact" class="btn2">Contact Me</a>
+        <div class="social-icons">
+          <a href="https://github.com/Safna-musthafa22" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+
+          <a
+            href="https://linkedin.com/in/safna-musthafa-82303441a"
+            target="_blank"
+          >
+            <i class="fab fa-linkedin"></i>
+          </a>
+
+          <a href="mailto:safna2346@gmail.com">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="{{ url_for('static', filename='profile.jpg') }}"
+          alt="Profile"
+        />
+      </div>
+    </section>
+
+    <!-- About -->
+
+    <section id="about" data-aos="fade-up">
+      <h2>About Me</h2>
+
+      <p>
+        Hello! I'm a passionate and enthusiastic
+        <strong>MCA (Master of Computer Applications) student</strong> with a
+        strong interest in Information Technology, Software Development, and Web
+        Technologies. I enjoy exploring new technologies, learning programming
+        languages, and developing creative solutions to real-world problems.
+      </p>
+
+      <p>
+        I have a keen interest in
+        <strong
+          >Python, Web Development, Database Management, Artificial
+          Intelligence,</strong
+        >
+        and modern software technologies. I love coding, designing user-friendly
+        websites, building innovative projects, and improving my technical and
+        problem-solving skills.
+      </p>
+
+      <p>
+        I consider myself a quick learner, creative thinker, and dedicated
+        individual who is always excited to learn new things and take on
+        challenges. I believe in continuous learning and staying updated with
+        the latest trends in technology.
+      </p>
+
+      <p>
+        My goal is to become a skilled IT professional, gain practical
+        experience, and contribute to innovative projects by developing
+        efficient and user-friendly digital solutions.
+      </p>
+
+      <p>
+        <em
+          >"Dream Big, Learn More, Code Creatively, and Create Something
+          Amazing!"</em
+        >
+      </p>
+    </section>
+
+    <!-- Skills -->
+
+    <section id="skills" data-aos="fade-right">
+      <h2>My Skills</h2>
+
+      <div class="skill">
+        <p>Java</p>
+        <div class="progress">
+          <div class="progress-bar java">80%</div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>Python</p>
+        <div class="progress">
+          <div class="progress-bar python">75%</div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>HTML & CSS</p>
+        <div class="progress">
+          <div class="progress-bar html">90%</div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>JavaScript</p>
+        <div class="progress">
+          <div class="progress-bar js">70%</div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>React</p>
+        <div class="progress">
+          <div class="progress-bar react">70%</div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>MySQL</p>
+        <div class="progress">
+          <div class="progress-bar mysql">75%</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+
+    <section id="education" data-aos="fade-left">
+      <h2>Education</h2>
+
+      <div class="edu-card">
+        <h3>🎓 Graduation</h3>
+        <p>
+          Bachelor's Degree - University Institute of Technology Pathanapuram
+        </p>
+      </div>
+
+      <div class="edu-card">
+        <h3>🎓Post Graduation</h3>
+        <p>
+          Master of Computer applications- Mar Thoma Institute Of Information
+          Technology,Ayur
+        </p>
+      </div>
+
+      <div class="edu-card">
+        <h3>💻 Internship</h3>
+        <p>
+          Java Full Stack Development - Currently learning Java, Spring Boot,
+          React, MySQL, HTML, CSS and JavaScript.
+        </p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+
+    <section id="experience" data-aos="fade-up">
+      <h2>Experience</h2>
+
+      <div class="experience-card">
+        <h3>Java Full Stack Developer Trainee</h3>
+
+        <p><strong>Institute:</strong> Java Full Stack Training</p>
+
+        <p>
+          Learning Java, Spring Boot, React, HTML, CSS, JavaScript, Python and
+          MySQL through hands-on projects.
+        </p>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>What I Do</h2>
+
+      <div class="services-container">
+        <div class="service-card">
+          <h3>🌐 Web Development</h3>
+          <p>
+            I build responsive and user-friendly websites using HTML, CSS,
+            JavaScript and React.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <h3>☕ Java Development</h3>
+          <p>Learning Java, Spring Boot and developing backend applications.</p>
+        </div>
+
+        <div class="service-card">
+          <h3>🗄️ Database</h3>
+          <p>Working with MySQL and SQLite for database management.</p>
+        </div>
+
+        <div class="service-card">
+          <h3>🐍 Python Programming</h3>
+          <p>
+            Developing Python applications, solving programming problems and
+            exploring backend development.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+
+    <section id="achievements">
+      <h2>Achievements</h2>
+
+      <div class="achievement-container">
+        <div class="achievement-card">
+          <h3>🏆 Java Full Stack</h3>
+          <p>Completed Java Full Stack Development Training.</p>
+        </div>
+
+        <div class="achievement-card">
+          <h3>💻 Web Projects</h3>
+          <p>
+            Developed responsive web applications using HTML, CSS, JavaScript
+            and React.
+          </p>
+        </div>
+
+        <div class="achievement-card">
+          <h3>📚 Continuous Learning</h3>
+          <p>
+            Learning Spring Boot, React, Python and MySQL through practical
+            projects.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+
+    <section id="projects" data-aos="zoom-in">
+      <h2>My Projects</h2>
+
+      <div class="projects-container">
+        <div class="project-card">
+          <img
+            src="{{ url_for('static', filename='movie.png') }}"
+            alt="Movie Ticket Booking"
+          />
+
+          <h3>Movie Ticket Booking</h3>
+
+          <p>
+            A React-based movie ticket booking website with a responsive user
+            interface.
+          </p>
+
+          <h4>Technologies Used</h4>
+
+          <p>React, HTML, CSS, JavaScript</p>
+
+          <a
+            href="https://github.com/safna-musthafa22/movie-ticket-booking"
+            class="btn"
+            >GitHub</a
+          >
+          <a
+            href="https://movie-ticket-booking-ruby-iota.vercel.app/"
+            class="btn2"
+            >Live Demo</a
+          >
+        </div>
+
+        <div class="project-card">
+          <img
+            src="{{ url_for('static', filename='') }}"
+            alt="Movie Ticket Booking"
+          />
+
+          <h3>Civil Registry</h3>
+
+          <p>
+            Civil Registry is a web-based application that helps citizens apply
+            for government documents such as Aadhaar, PAN, Passport, and
+            certificates like birth, death, caste, and income online. It
+            simplifies the application process, saves time, and reduces the need
+            to visit government offices.
+          </p>
+
+          <h4>Technologies Used</h4>
+
+          <p>React, HTML, CSS, JavaScript, PHP</p>
+
+          <a href="#" class="btn">GitHub</a>
+          <a href="#" class="btn2">Live Demo</a>
+        </div>
+
+        <div class="project-card">
+          <img
+            src="{{ url_for('static', filename='fh.png') }}"
+            alt="Movie Ticket Booking"
+          />
+
+          <h3>Foreign Handling</h3>
+
+          <p>
+            Foreign Handling System is a web-based application that helps manage
+            foreign visitors, passport verification, visa processing, tourism
+            services, and travel bookings. It improves communication between
+            tourists and authorities, ensuring a safe, organized, and convenient
+            travel experience.
+          </p>
+
+          <h4>Technologies Used</h4>
+
+          <p>React, HTML, CSS, JavaScript, Python, Django</p>
+
+          <a
+            href="https://github.com/safna-musthafa22/foreign-handling"
+            class="btn"
+            >GitHub</a
+          >
+          <a href="https://foreign-handling.onrender.com" class="btn2"
+            >Live Demo</a
+          >
+        </div>
+
+        <div class="project-card">
+          <img
+            src="{{ url_for('static', filename='ev.png') }}"
+            alt="EV Charging"
+          />
+
+          <h3>Electric Vehicle Recharging Bunk</h3>
+
+          <p>
+            The Electric Vehicle Recharging Bunk is a web-based application that
+            enables EV users to locate charging stations, check slot
+            availability, and book recharging slots online. It helps reduce
+            waiting time and provides a convenient charging experience.
+          </p>
+
+          <h4>Technologies Used</h4>
+
+          <p>HTML, CSS, JavaScript, PHP</p>
+
+          <a href="#" class="btn">GitHub</a>
+          <a href="#" class="btn2">Live Demo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+
+    <section id="certificates" data-aos="fade-up">
+      <h2>Certificates</h2>
+
+      <div class="certificate-container">
+        <div class="certificate-card">
+          <h3>Java Full Stack Development</h3>
+          <p>Successfully completed Java Full Stack Development course.</p>
+
+          <a href="static/certificate.png" class="btn">View Certificate</a>
+        </div>
+
+        <div class="certificate-card">
+          <h3>python web development with django</h3>
+          <p>
+            Successfully completed python web development with django course.
+          </p>
+
+          <a href="static/python web development with django.jpeg" class="btn"
+            >View Certificate</a
+          >
+        </div>
+
+        <div class="certificate-card">
+          <h3>HTML</h3>
+          <p>Successfully completed HTML course.</p>
+
+          <a href="static/HTML.pdf" class="btn">View Certificate</a>
+        </div>
+
+        <div class="certificate-card">
+          <h3>Python and Data Science</h3>
+          <p>Successfully completed python and Data Science course.</p>
+
+          <a href="static/Python and Data Science.pdf" class="btn"
+            >View Certificate</a
+          >
+        </div>
+
+        <div class="certificate-card">
+          <h3>TCS</h3>
+          <p>Successfully TCS course.</p>
+
+          <a href="static/tcs.pdf" class="btn">View Certificate</a>
+        </div>
+
+        <div class="certificate-card">
+          <h3>C</h3>
+          <p>Successfully completed C course.</p>
+
+          <a href="static/C.pdf" class="btn">View Certificate</a>
+        </div>
+
+        <div class="certificate-card">
+          <h3>Statitics and Excel</h3>
+          <p>Successfully completed Statitics and Excel course.</p>
+
+          <a href="static/Statitics and Excel.pdf" class="btn"
+            >View Certificate</a
+          >
+        </div>
+
+        <div class="certificate-card">
+          <h3>Python Programming</h3>
+          <p>Completed Python Programming course.</p>
+
+          <a href="static/Python.pdf" class="btn">View Certificate</a>
+        </div>
+
+        <div class="certificate-card">
+          <h3>Web Development</h3>
+          <p>Completed HTML, CSS & JavaScript course.</p>
+
+          <a href="static/Udemy.pdf" class="btn">View Certificate</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" data-aos="fade-right">
+      <h2>Resume</h2>
+
+      <p>You can download my latest resume below.</p>
+
+      <a
+        href="{{ url_for('static', filename='resume.pdf') }}"
+        class="btn"
+        download
+      >
+        Download Resume
+      </a>
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact" data-aos="fade-left">
+      <h2>Contact Me</h2>
+
+      <form action="/contact" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+
+        <input type="email" name="email" placeholder="Your Email" required />
+
+        <textarea
+          name="message"
+          rows="6"
+          placeholder="Your Message"
+          required
+        ></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+      <p>© 2026 Safna Musthafa | All Rights Reserved</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+    <button id="topBtn" title="Go to Top">↑</button>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
