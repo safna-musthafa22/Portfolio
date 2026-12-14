@@ -676,3 +676,265 @@ body.light-mode footer {
   max-width: 850px;
   margin: 20px auto 0;
 }
+
+/* ==========================
+   Improved Responsive Design
+========================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Header */
+
+header {
+  width: 100%;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+nav a {
+  margin: 0;
+}
+
+/* Hero */
+
+.hero {
+  gap: 40px;
+}
+
+.hero-text {
+  min-width: 0;
+}
+
+.hero-text h1 {
+  font-size: clamp(32px, 5vw, 60px);
+  overflow-wrap: break-word;
+}
+
+/* Sections */
+
+section {
+  max-width: 1200px;
+  scroll-margin-top: 100px;
+}
+
+.about p {
+  color: inherit;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+/* Projects and Certificates */
+
+.projects-container,
+.certificate-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 25px;
+}
+
+.project-card,
+.certificate-card {
+  width: 100%;
+  min-width: 0;
+}
+
+.project-card img {
+  display: block;
+  max-width: 100%;
+}
+
+.project-card .btn,
+.project-card .btn2,
+.certificate-card .btn {
+  display: inline-block;
+  width: auto;
+  max-width: calc(100% - 30px);
+  overflow-wrap: anywhere;
+}
+
+/* Contact */
+
+form {
+  width: 100%;
+  max-width: 700px;
+}
+
+input,
+textarea {
+  max-width: 100%;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  header {
+    padding: 15px;
+  }
+
+  header h1 {
+    font-size: 23px;
+  }
+
+  nav {
+    width: 100%;
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    justify-content: center;
+    padding: 160px 20px 50px;
+    min-height: auto;
+    gap: 20px;
+  }
+
+  .hero-text {
+    width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .hero-text p {
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  .hero-image img {
+    width: 200px;
+    height: 200px;
+  }
+
+  section {
+    width: 90%;
+    padding: 55px 0;
+  }
+
+  .services-container,
+  .achievement-container {
+    grid-template-columns: 1fr;
+  }
+
+  .btn,
+  .btn2 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  #topBtn {
+    right: 15px;
+    bottom: 15px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+  header {
+    padding: 12px 10px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  nav {
+    gap: 8px;
+  }
+
+  nav a {
+    font-size: 13px;
+    margin: 0;
+  }
+
+  #theme-toggle {
+    padding: 8px 12px;
+  }
+
+  .hero {
+    padding: 180px 15px 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 29px;
+  }
+
+  .hero-text h2 {
+    font-size: 20px;
+  }
+
+  .hero-text p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .hero-image img {
+    width: 170px;
+    height: 170px;
+  }
+
+  section {
+    width: 92%;
+    padding: 40px 0;
+  }
+
+  section h2 {
+    font-size: 23px;
+  }
+
+  .card,
+  .edu-card,
+  .experience-card,
+  .service-card,
+  .achievement-card,
+  .certificate-card {
+    padding: 18px;
+  }
+
+  .project-card .btn,
+  .project-card .btn2,
+  .certificate-card .btn {
+    display: block;
+    width: calc(100% - 30px);
+    max-width: none;
+    text-align: center;
+  }
+
+  .social-icons a {
+    width: 42px;
+    height: 42px;
+    margin: 5px;
+  }
+
+  footer {
+    font-size: 13px;
+    padding: 20px 10px;
+  }
+}
