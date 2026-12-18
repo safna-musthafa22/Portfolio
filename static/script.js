@@ -1,59 +1,89 @@
-const text = "Java Full Stack Developer";
-let index = 0;
+document.addEventListener("DOMContentLoaded", () => {
+  // Typing animation
+  const typingElement = document.getElementById("typing");
+  const phrases = [
+    "Java Full Stack Developer",
+    "Web Developer",
+    "Python Programmer",
+  ];
 
-function typeEffect() {
-  if (index < text.length) {
-    document.getElementById("typing").innerHTML += text.charAt(index);
-    index++;
-    setTimeout(typeEffect, 100);
+  if (typingElement) {
+    let phraseIndex = 0;
+    let charIndex = 0;
+    let deleting = false;
+
+    function typeEffect() {
+      const currentPhrase = phrases[phraseIndex];
+
+      typingElement.textContent = currentPhrase.substring(0, charIndex);
+
+      if (!deleting) {
+        charIndex++;
+
+        if (charIndex > currentPhrase.length) {
+          deleting = true;
+          setTimeout(typeEffect, 1300);
+          return;
+        }
+      } else {
+        charIndex--;
+
+        if (charIndex < 0) {
+          deleting = false;
+          charIndex = 0;
+          phraseIndex = (phraseIndex + 1) % phrases.length;
+        }
+      }
+
+      setTimeout(typeEffect, deleting ? 45 : 90);
+    }
+
+    typeEffect();
   }
-}
 
-window.onload = function () {
-  // Start typing animation
-  typeEffect();
-
-  // Theme Toggle
+  // Theme toggle
   const themeBtn = document.getElementById("theme-toggle");
 
   if (themeBtn) {
-    themeBtn.addEventListener("click", function () {
+    themeBtn.onclick = function () {
       document.body.classList.toggle("light-mode");
 
-      if (document.body.classList.contains("light-mode")) {
-        themeBtn.innerHTML = "☀️";
-      } else {
-        themeBtn.innerHTML = "🌙";
-      }
+      const isLight = document.body.classList.contains("light-mode");
+      themeBtn.textContent = isLight ? "☀️" : "🌙";
+    };
+  }
+
+  // Back to top
+  const topBtn = document.getElementById("topBtn");
+
+  if (topBtn) {
+    window.addEventListener("scroll", () => {
+      topBtn.style.display = window.scrollY > 300 ? "block" : "none";
+    });
+
+    topBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
     });
   }
 
-  // Back to Top Button
+  // Animate skill bars when the skills section enters view
+  const skillsSection = document.getElementById("skills");
 
-  const topBtn = document.getElementById("topBtn");
+  if (skillsSection && "IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            skillsSection.querySelectorAll(".progress-bar").forEach((bar) => {
+              bar.style.animationPlayState = "running";
+            });
+            observer.disconnect();
+          }
+        });
+      },
+      { threshold: 0.2 },
+    );
 
-  window.addEventListener("scroll", function () {
-    if (window.scrollY > 300) {
-      topBtn.style.display = "block";
-    } else {
-      topBtn.style.display = "none";
-    }
-  });
-
-  topBtn.addEventListener("click", function () {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
-  });
-
-  // // Preloader
-
-  // window.addEventListener("load", function () {
-  //   const loader = document.getElementById("preloader");
-
-  //   if (loader) {
-  //     loader.style.display = "none";
-  //   }
-  // });
-};
+    observer.observe(skillsSection);
+  }
+});

@@ -29,7 +29,13 @@
         <a href="#contact">Contact</a>
       </nav>
 
-      <button id="theme-toggle">🌙</button>
+      <button
+        type="button"
+        id="theme-toggle"
+        aria-label="Switch to light theme"
+      >
+        🌙
+      </button>
     </header>
 
     <!-- Hero Section -->
@@ -79,34 +85,31 @@
 
       <p>
         Hello! I'm a passionate and enthusiastic
-        <strong>MCA (Master of Computer Applications) student</strong> with a
-        strong interest in Information Technology, Software Development, and Web
-        Technologies. I enjoy exploring new technologies, learning programming
-        languages, and developing creative solutions to real-world problems.
+        <strong>MCA Graduate</strong> with a strong interest in Information
+        Technology, Software Development, and Web Technologies. I enjoy
+        exploring new technologies, learning programming languages, and
+        developing creative solutions to real-world problems.
       </p>
 
       <p>
-        I have a keen interest in
-        <strong
-          >Python, Web Development, Database Management, Artificial
-          Intelligence,</strong
-        >
-        and modern software technologies. I love coding, designing user-friendly
-        websites, building innovative projects, and improving my technical and
-        problem-solving skills.
+        I have knowledge of
+        <strong>Java, Python, HTML, CSS, JavaScript, React, and MySQL</strong>.
+        I am interested in Java Full Stack Development, Web Development,
+        Database Management, and modern software technologies.
       </p>
 
       <p>
         I consider myself a quick learner, creative thinker, and dedicated
         individual who is always excited to learn new things and take on
-        challenges. I believe in continuous learning and staying updated with
-        the latest trends in technology.
+        challenges. I continuously work on improving my technical and
+        problem-solving skills through practical projects.
       </p>
 
       <p>
-        My goal is to become a skilled IT professional, gain practical
+        My goal is to become a skilled
+        <strong>Java Full Stack Developer</strong>, gain professional
         experience, and contribute to innovative projects by developing
-        efficient and user-friendly digital solutions.
+        efficient and user-friendly applications.
       </p>
 
       <p>
@@ -281,50 +284,41 @@
         <div class="project-card">
           <img
             src="{{ url_for('static', filename='movie.png') }}"
-            alt="Movie Ticket Booking"
+            alt="Movie Ticket Booking Project"
           />
 
           <h3>Movie Ticket Booking</h3>
-
           <p>
-            A React-based movie ticket booking website with a responsive user
-            interface.
+            A React-based movie ticket booking website with a responsive
+            interface that allows users to explore and book movie tickets.
           </p>
 
           <h4>Technologies Used</h4>
-
           <p>React, HTML, CSS, JavaScript</p>
 
           <a
             href="https://github.com/safna-musthafa22/movie-ticket-booking"
             class="btn"
+            target="_blank"
             >GitHub</a
           >
           <a
             href="https://movie-ticket-booking-ruby-iota.vercel.app/"
             class="btn2"
+            target="_blank"
             >Live Demo</a
           >
         </div>
 
         <div class="project-card">
-          <img
-            src="{{ url_for('static', filename='') }}"
-            alt="Movie Ticket Booking"
-          />
-
           <h3>Civil Registry</h3>
-
           <p>
-            Civil Registry is a web-based application that helps citizens apply
-            for government documents such as Aadhaar, PAN, Passport, and
-            certificates like birth, death, caste, and income online. It
-            simplifies the application process, saves time, and reduces the need
-            to visit government offices.
+            A web-based application designed to simplify the process of applying
+            for government documents such as Aadhaar, PAN, passports, and
+            various certificates online.
           </p>
 
           <h4>Technologies Used</h4>
-
           <p>React, HTML, CSS, JavaScript, PHP</p>
 
           <a href="#" class="btn">GitHub</a>
@@ -334,29 +328,29 @@
         <div class="project-card">
           <img
             src="{{ url_for('static', filename='fh.png') }}"
-            alt="Movie Ticket Booking"
+            alt="Foreign Handling Project"
           />
 
           <h3>Foreign Handling</h3>
-
           <p>
-            Foreign Handling System is a web-based application that helps manage
-            foreign visitors, passport verification, visa processing, tourism
-            services, and travel bookings. It improves communication between
-            tourists and authorities, ensuring a safe, organized, and convenient
-            travel experience.
+            A web-based application developed to manage foreign visitors,
+            passport verification, visa processing, tourism services, and
+            travel-related activities.
           </p>
 
           <h4>Technologies Used</h4>
-
-          <p>React, HTML, CSS, JavaScript, Python, Django</p>
+          <p>Python, Django, HTML, CSS, JavaScript</p>
 
           <a
             href="https://github.com/safna-musthafa22/foreign-handling"
             class="btn"
+            target="_blank"
             >GitHub</a
           >
-          <a href="https://foreign-handling.onrender.com" class="btn2"
+          <a
+            href="https://foreign-handling.onrender.com"
+            class="btn2"
+            target="_blank"
             >Live Demo</a
           >
         </div>
@@ -364,20 +358,16 @@
         <div class="project-card">
           <img
             src="{{ url_for('static', filename='ev.png') }}"
-            alt="EV Charging"
+            alt="EV Charging Project"
           />
 
           <h3>Electric Vehicle Recharging Bunk</h3>
-
           <p>
-            The Electric Vehicle Recharging Bunk is a web-based application that
-            enables EV users to locate charging stations, check slot
-            availability, and book recharging slots online. It helps reduce
-            waiting time and provides a convenient charging experience.
+            A web-based application that helps EV users find charging stations,
+            check slot availability, and book charging slots online.
           </p>
 
           <h4>Technologies Used</h4>
-
           <p>HTML, CSS, JavaScript, PHP</p>
 
           <a href="#" class="btn">GitHub</a>
@@ -482,21 +472,33 @@
     <!-- Contact -->
 
     <section id="contact" data-aos="fade-left">
-      <h2>Contact Me</h2>
+      <h2>Get In Touch</h2>
+
+      <p>
+        Have a project idea or a job opportunity? Feel free to contact me. I'd
+        be happy to connect with you!
+      </p>
 
       <form action="/contact" method="POST">
-        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="text" name="name" placeholder="Enter Your Name" required />
 
-        <input type="email" name="email" placeholder="Your Email" required />
+        <input
+          type="email"
+          name="email"
+          placeholder="Enter Your Email"
+          required
+        />
 
         <textarea
           name="message"
           rows="6"
-          placeholder="Your Message"
+          placeholder="Write Your Message"
           required
         ></textarea>
 
-        <button type="submit" class="btn">Send Message</button>
+        <button type="submit" class="btn">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
       </form>
     </section>
 
@@ -506,6 +508,10 @@
       <p>© 2026 Safna Musthafa | All Rights Reserved</p>
     </footer>
 
+    <button id="topBtn" title="Go to Top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
     <script>
@@ -514,10 +520,6 @@
         once: true,
       });
     </script>
-
-    <script src="{{ url_for('static', filename='script.js') }}"></script>
-
-    <button id="topBtn" title="Go to Top">↑</button>
 
     <script src="{{ url_for('static', filename='script.js') }}"></script>
   </body>
